@@ -1,24 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/Header";
+import Banner from "./components/Banner";
+import Gallery from "./components/Gallery";
+import Footer from "./components/Footer";
 
 function App() {
+  const galleryImages = [
+    "https://picsum.photos/300?1",
+    "https://picsum.photos/300?2",
+    "https://picsum.photos/300?3",
+    "https://picsum.photos/300?4"
+  ]
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header />
+      <Banner
+        title="Welcome to React"
+        text="This page was built using reusable React components and props."
+      />
+      <Gallery
+        images={galleryImages}
+      />
+      <Footer />
+    </>
   );
 }
 
